@@ -1,6 +1,11 @@
 The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/) (EOP) is a generic architecture and a comprehensive implementation for textual inference in multiple languages. The platform includes state-of-art algorithms, a large number of knowledge resources, and facilities for experimenting and testing innovative approaches. 
 
-**This documentation is for the EOP developers only**. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/
+##### Major changes of release 1.2.0 compared to the previous release 1.1.4
 
-#### Release Schedule 
-EOP 1.2.1: January 2015
+_New Features_:
+* P1EDA (alignment-based EDA) – this EDA tries to align T with H, according to different aspects of their representation: lexical, syntactic, etc. It  eventually classifies whether or not T entails H by considering the plausibility of those alignments.
+* LAP for Bulgarian language.
+
+_Bug Fixes_:  
+* Rrong Ant build script for installing TreeTagger.
+
