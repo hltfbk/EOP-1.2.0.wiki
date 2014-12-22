@@ -8,5 +8,5 @@ _New Features_:
 * LAP for Bulgarian language.
 
 _Bug Fixes_:  
-* Wrong Ant build script for installing TreeTagger.
+* Wrong Ant build script and documentation for installing TreeTagger.
 
