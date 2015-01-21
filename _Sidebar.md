@@ -22,6 +22,3 @@
 * [[Mailing Lists | Mailing Lists]]
 * [[Available Projects | Available Projects]]
 * [[Results Archive | Results Archive]]
-
-***
- <img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/Google_Analytics_2015-01-21%2009-37-35.jpeg" alt="danger" align="left" width="10%" height="10%"> 
