@@ -10,5 +10,5 @@ _New Features_:
 _Bug Fixes_:  
 * Wrong Ant build script and documentation for installing TreeTagger.
 
- <img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/Google_Analytics_2015-01-21%2009-37-35.jpeg" alt="danger" align="left" width="10%" height="10%"> 
+ <img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/Google_Analytics_2015-01-21%2009-37-35.jpeg"  align="left" width="10%" height="10%"> 
 
