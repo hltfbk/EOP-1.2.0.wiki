@@ -24,4 +24,4 @@
 * [[Results Archive | Results Archive]]
 
 ***
- <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> 
+ <img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/Google_Analytics_2015-01-21%2009-37-35.jpeg" alt="danger" align="left" width="10%" height="10%"> 
