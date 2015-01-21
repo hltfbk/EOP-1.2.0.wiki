@@ -23,3 +23,5 @@
 * [[Available Projects | Available Projects]]
 * [[Results Archive | Results Archive]]
 
+***
+ <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> 
