@@ -115,7 +115,7 @@ Download and Install the EOP Java distribution as described in page [[Installati
 
 2. Take a look at the annotated pair:  
  ```
- > cat eop-resources-1.2.0/results/EditDistanceEDA_EN.xml_results.xml
+ > cat eop-resources-1.2.0/results/results.xml
  ```
 
 
