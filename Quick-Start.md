@@ -59,7 +59,7 @@ Download and Install the EOP Java distribution as described in page [[Installati
      -train 
      -trainFile ./eop-resources-1.2.0/data-set/English_dev.xml
  ```
- <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> As default the pre-processed files are save into /tmp/EN/dev (see EditDistanceEDA_EN.xml); each time you train an EDA be sure that that directory is empty.
+ <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> As default the pre-processed files are save into /tmp/EN/dev (see EditDistanceEDA_EN.xml); before running EOPRunner be sure that the directory exists and remember to empty it each time you train an EDA.
 
 
 
@@ -82,7 +82,7 @@ Download and Install the EOP Java distribution as described in page [[Installati
        -testFile ./eop-resources-1.2.0/data-set/English_test.xml
        -output ./eop-resources-1.2.0/results/
  ```
- <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> As default the pre-processed files are save into /tmp/EN/test (see EditDistanceEDA_EN.xml); each time you annotate be sure that that directory is empty.
+ <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> As default the pre-processed files are save into /tmp/EN/test (see EditDistanceEDA_EN.xml); before running EOPRunner be sure that the directory exists and remember to empty it each time you annotate.
 
 2. Take a look at the annotated data set:
 
