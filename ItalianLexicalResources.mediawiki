@@ -129,3 +129,59 @@ The resources are available for download from the Artifactory repository -- [[It
 
 |}
 
+{{ItalianParaphraseTable}}
+
+==Italian Paraphrase Table==
+
+The Italian paraphrase table is similar to a translation phrase table, only both the source and target languages are the same. It was obtained from a bilingual English-Italian translation table, by translating back and forth (so to speak), and using some filters to avoid as much noise as possible. Here is a sample from the table, which contains also paraphrase probabilities and word-level alignments:
+
+
+{|
+|-
+!phrase 1
+!phrase 2
+!probabilities
+!alignment
+
+|-
+|Oriente 
+|dell' est 
+|8.3403675825e-05 3.26660488188e-05 
+|0-0 0-1 (2)
+
+|-
+|Oriente 
+|orientale 
+|0.0289970464107 0.1030637784109 
+|0-0 (3)
+
+|-
+|Oriente 
+|di Levante 
+|0.00066489375 2.6212694103e-05 
+|0-1 (1) 
+
+|-
+|Oriente 
+|Est 
+|0.0717464906149 0.03115844430799 
+|0-0 (3)
+
+|-
+
+|-
+|merito all' evoluzione 
+|sull' andamento 
+|6.6540063843e-08 2.2462629514e-06 
+|0-0 1-0 2-1 (1) 
+
+|-
+|merito all' evoluzione 
+|sui progressi realizzati 
+|3.4636629312e-07 6.2507666868e-07 
+|0-0 1-0 2-1 2-2 (1) 
+|}
+
+
+The [[Italian paraphrase table|http://hlt-services4.fbk.eu:8080/artifactory/simple/third-party-library/eu/fbk/vivis-paraphrase-it/1.2]] is currently used by the Alignment EDA (P1EDA).  
+
