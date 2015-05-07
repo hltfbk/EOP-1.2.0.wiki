@@ -21,7 +21,7 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
  ```
  > cd ~
  > chmod 750 install.sh
- > sh ./install.sh 1.2.0
+ > bash ./install.sh 1.2.0
  ``` 
 
 ### Maven Artifacts Distribution
